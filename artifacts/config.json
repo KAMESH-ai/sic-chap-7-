@@ -1,0 +1,18 @@
+{
+  "best_model": "Calibrated LR (Word+Char TF-IDF)",
+  "model_type": "sklearn",
+  "categories": [
+    "Fiction & Literature",
+    "Food and Drink",
+    "Mystery & Thriller",
+    "Nonfiction",
+    "Sequential Art",
+    "YA, Romance & Fantasy"
+  ],
+  "train_size": 621,
+  "test_size": 156,
+  "total_size": 777,
+  "test_accuracy": 0.7564,
+  "cv_accuracy_mean": 0.7376,
+  "cv_accuracy_std": 0.0384
+}

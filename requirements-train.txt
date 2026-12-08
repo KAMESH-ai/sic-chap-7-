@@ -1,0 +1,6 @@
+-r requirements.txt
+requests
+beautifulsoup4
+lxml
+keras
+torch
